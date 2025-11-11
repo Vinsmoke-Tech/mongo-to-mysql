@@ -1,0 +1,2308 @@
+[2025-11-11T04:23:11.959Z] Connected to MongoDB
+[2025-11-11T04:23:11.997Z] Connected to MySQL
+[2025-11-11T04:23:12.548Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:23:13.493Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:23:14.027Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:23:14.650Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:23:15.075Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:23:15.633Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:23:16.114Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:23:16.793Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:23:17.050Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:23:17.325Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:23:17.733Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:23:18.433Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:23:18.856Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:23:19.476Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:23:20.054Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:23:20.877Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:23:21.491Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:23:21.952Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:23:22.562Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:23:23.062Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:23:23.712Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:23:24.462Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:23:24.967Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:23:25.611Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:23:26.398Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:23:27.455Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:23:28.481Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:23:29.298Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:23:30.363Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:23:31.474Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:23:32.349Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:23:33.396Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:23:34.144Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:23:34.789Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:23:35.461Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:23:36.265Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:23:37.521Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:23:38.700Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:23:40.343Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:23:41.598Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:23:42.345Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:23:42.875Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:23:43.536Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:23:44.089Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:23:44.654Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:23:46.008Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:23:46.884Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:23:47.842Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:23:48.556Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:23:49.844Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:23:51.504Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:23:52.448Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:23:53.316Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:23:54.362Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:23:55.619Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:23:56.437Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:23:57.631Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:23:58.709Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:23:59.571Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:24:00.465Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:24:00.968Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:24:01.508Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:24:02.454Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:24:03.287Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:24:03.965Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:24:04.925Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:24:05.403Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:24:05.437Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:24:05.437Z] Migration finished successfully.
+[2025-11-11T04:24:05.445Z] Connections closed.
+[2025-11-11T04:24:06.871Z] Connected to MongoDB
+[2025-11-11T04:24:06.895Z] Connected to MySQL
+[2025-11-11T04:24:07.103Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:24:07.923Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:24:08.449Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:24:09.069Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:24:09.510Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:24:10.041Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:24:10.575Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:24:11.172Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:24:11.416Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:24:11.703Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:24:12.153Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:24:12.969Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:24:13.459Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:24:14.147Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:24:14.774Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:24:15.651Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:24:16.387Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:24:17.016Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:24:17.573Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:24:18.012Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:24:19.008Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:24:19.991Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:24:21.059Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:24:21.935Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:24:23.028Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:24:23.991Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:24:25.044Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:24:25.932Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:24:26.898Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:24:28.138Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:24:29.251Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:24:30.419Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:24:31.703Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:24:32.432Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:24:33.294Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:24:34.093Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:24:35.421Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:24:36.824Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:24:38.509Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:24:40.234Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:24:41.303Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:24:42.080Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:24:42.908Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:24:43.529Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:24:44.075Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:24:45.108Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:24:45.797Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:24:46.985Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:24:47.627Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:24:48.882Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:24:49.870Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:24:50.758Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:24:51.862Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:24:53.060Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:24:54.752Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:24:56.016Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:24:57.728Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:24:58.961Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:25:00.002Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:25:01.077Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:25:01.490Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:25:02.129Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:25:03.250Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:25:03.895Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:25:04.940Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:25:05.761Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:25:06.648Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:25:06.683Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:25:06.683Z] Migration finished successfully.
+[2025-11-11T04:25:06.698Z] Connections closed.
+[2025-11-11T04:25:10.479Z] Connected to MongoDB
+[2025-11-11T04:25:10.500Z] Connected to MySQL
+[2025-11-11T04:25:10.670Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:25:11.421Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:25:11.946Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:25:12.828Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:25:13.436Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:25:14.071Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:25:14.600Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:25:15.265Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:25:15.532Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:25:15.736Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:25:16.155Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:25:16.697Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:25:17.093Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:25:17.696Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:25:18.349Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:25:19.581Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:25:20.448Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:25:21.195Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:25:22.069Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:25:22.543Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:25:23.306Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:25:24.164Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:25:24.912Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:25:25.492Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:25:26.429Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:25:27.413Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:25:28.140Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:25:28.539Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:25:29.654Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:25:30.565Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:25:31.511Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:25:32.442Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:25:33.535Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:25:34.445Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:25:35.404Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:25:36.483Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:25:37.854Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:25:39.121Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:25:40.632Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:25:42.668Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:25:43.492Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:25:44.172Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:25:44.771Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:25:45.550Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:25:46.276Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:25:47.023Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:25:47.737Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:25:48.921Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:25:49.649Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:25:50.704Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:25:51.661Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:25:52.592Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:25:53.516Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:25:54.536Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:25:55.890Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:25:56.744Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:25:58.335Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:25:59.849Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:26:01.692Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:26:03.040Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:26:04.228Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:26:04.943Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:26:06.578Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:26:07.512Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:26:08.419Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:26:09.646Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:26:10.377Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:26:10.419Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:26:10.420Z] Migration finished successfully.
+[2025-11-11T04:26:10.435Z] Connections closed.
+[2025-11-11T04:26:14.471Z] Connected to MongoDB
+[2025-11-11T04:26:14.494Z] Connected to MySQL
+[2025-11-11T04:26:14.672Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:26:16.176Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:26:17.430Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:26:18.606Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:26:19.387Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:26:20.159Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:26:20.741Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:26:21.529Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:26:21.825Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:26:22.134Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:26:22.558Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:26:23.293Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:26:23.991Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:26:25.112Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:26:25.756Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:26:26.963Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:26:27.563Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:26:27.996Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:26:28.530Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:26:29.004Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:26:29.596Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:26:30.527Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:26:31.101Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:26:31.670Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:26:32.334Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:26:33.298Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:26:34.093Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:26:34.752Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:26:35.678Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:26:36.571Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:26:37.450Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:26:38.369Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:26:39.488Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:26:40.390Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:26:41.253Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:26:42.359Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:26:43.758Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:26:45.397Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:26:47.531Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:26:49.594Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:26:50.766Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:26:51.459Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:26:52.092Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:26:53.108Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:26:53.650Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:26:54.347Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:26:54.859Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:26:56.218Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:26:56.871Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:26:57.782Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:26:58.615Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:26:59.336Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:27:00.184Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:27:01.161Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:27:02.411Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:27:03.421Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:27:05.019Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:27:06.493Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:27:07.906Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:27:08.939Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:27:09.824Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:27:10.587Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:27:11.728Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:27:12.688Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:27:13.462Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:27:14.262Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:27:14.984Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:27:15.044Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:27:15.045Z] Migration finished successfully.
+[2025-11-11T04:27:15.059Z] Connections closed.
+[2025-11-11T04:27:18.441Z] Connected to MongoDB
+[2025-11-11T04:27:18.467Z] Connected to MySQL
+[2025-11-11T04:27:18.644Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:27:19.591Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:27:20.496Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:27:21.204Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:27:21.514Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:27:22.023Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:27:22.545Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:27:23.209Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:27:23.431Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:27:23.657Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:27:24.031Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:27:24.586Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:27:24.939Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:27:25.458Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:27:26.181Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:27:27.288Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:27:28.033Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:27:28.504Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:27:29.057Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:27:29.609Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:27:30.528Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:27:31.479Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:27:32.321Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:27:33.137Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:27:34.018Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:27:35.057Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:27:35.976Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:27:36.672Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:27:37.838Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:27:38.771Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:27:39.937Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:27:41.324Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:27:42.641Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:27:43.827Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:27:44.750Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:27:46.206Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:27:48.249Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:27:50.340Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:27:52.301Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:27:54.030Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:27:54.865Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:27:55.558Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:27:56.165Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:27:56.743Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:27:57.237Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:27:58.170Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:27:58.764Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:28:00.084Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:28:00.865Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:28:01.859Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:28:02.857Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:28:03.738Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:28:04.592Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:28:05.556Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:28:06.985Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:28:08.134Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:28:09.774Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:28:11.686Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:28:12.920Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:28:14.375Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:28:15.544Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:28:16.477Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:28:17.861Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:28:19.200Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:28:20.465Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:28:21.562Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:28:22.669Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:28:22.690Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:28:22.691Z] Migration finished successfully.
+[2025-11-11T04:28:22.701Z] Connections closed.
+[2025-11-11T04:28:25.812Z] Connected to MongoDB
+[2025-11-11T04:28:25.896Z] Connected to MySQL
+[2025-11-11T04:28:26.210Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:28:27.106Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:28:27.978Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:28:29.035Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:28:29.575Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:28:30.196Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:28:30.777Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:28:31.621Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:28:32.006Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:28:32.251Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:28:32.764Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:28:33.478Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:28:34.054Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:28:34.812Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:28:35.684Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:28:37.076Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:28:37.899Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:28:38.573Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:28:39.194Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:28:39.709Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:28:40.420Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:28:41.263Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:28:42.026Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:28:42.756Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:28:43.526Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:28:44.779Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:28:46.007Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:28:46.907Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:28:48.332Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:28:49.751Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:28:51.217Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:28:52.833Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:28:54.425Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:28:56.001Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:28:57.412Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:28:58.830Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:29:01.567Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:29:03.294Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:29:04.728Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:29:06.304Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:29:07.181Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:29:07.714Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:29:08.375Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:29:08.896Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:29:09.439Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:29:10.222Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:29:10.767Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:29:12.017Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:29:12.781Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:29:13.787Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:29:14.914Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:29:15.812Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:29:16.698Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:29:18.006Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:29:19.659Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:29:20.827Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:29:22.536Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:29:24.112Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:29:25.278Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:29:26.175Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:29:26.916Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:29:27.660Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:29:28.655Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:29:29.588Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:29:30.676Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:29:31.696Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:29:32.311Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:29:32.348Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:29:32.349Z] Migration finished successfully.
+[2025-11-11T04:29:32.361Z] Connections closed.
+[2025-11-11T04:29:35.987Z] Connected to MongoDB
+[2025-11-11T04:29:36.018Z] Connected to MySQL
+[2025-11-11T04:29:36.215Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:29:37.042Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:29:37.578Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:29:38.210Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:29:38.649Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:29:39.137Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:29:39.673Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:29:40.269Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:29:40.537Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:29:40.808Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:29:41.126Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:29:41.615Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:29:42.115Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:29:42.836Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:29:43.376Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:29:44.709Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:29:45.887Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:29:46.561Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:29:47.694Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:29:48.471Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:29:49.534Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:29:50.574Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:29:51.427Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:29:52.382Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:29:53.421Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:29:54.666Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:29:55.780Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:29:56.813Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:29:58.005Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:29:59.325Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:30:00.697Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:30:02.043Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:30:03.364Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:30:04.416Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:30:05.587Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:30:06.638Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:30:08.694Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:30:10.606Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:30:12.102Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:30:13.718Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:30:14.668Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:30:15.297Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:30:15.955Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:30:16.745Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:30:17.245Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:30:17.946Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:30:18.510Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:30:19.878Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:30:21.122Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:30:22.682Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:30:24.072Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:30:25.117Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:30:26.213Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:30:28.151Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:30:30.516Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:30:31.575Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:30:33.039Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:30:34.506Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:30:35.692Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:30:36.905Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:30:37.636Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:30:38.413Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:30:39.506Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:30:40.496Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:30:41.244Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:30:42.003Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:30:42.665Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:30:42.702Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:30:42.703Z] Migration finished successfully.
+[2025-11-11T04:30:42.715Z] Connections closed.
+[2025-11-11T04:30:43.814Z] Connected to MongoDB
+[2025-11-11T04:30:43.836Z] Connected to MySQL
+[2025-11-11T04:30:44.029Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:30:44.752Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:30:45.331Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:30:46.361Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:30:47.108Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:30:48.177Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:30:49.113Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:30:49.780Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:30:50.036Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:30:50.300Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:30:50.882Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:30:51.547Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:30:52.660Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:30:53.484Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:30:54.293Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:30:55.475Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:30:56.484Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:30:57.387Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:30:58.199Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:30:58.964Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:30:59.731Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:31:00.467Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:31:01.258Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:31:02.255Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:31:03.136Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:31:04.524Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:31:05.620Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:31:06.561Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:31:08.032Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:31:09.208Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:31:10.755Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:31:11.671Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:31:12.725Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:31:13.523Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:31:14.234Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:31:15.086Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:31:16.354Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:31:17.570Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:31:18.941Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:31:20.412Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:31:21.031Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:31:21.484Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:31:22.227Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:31:22.706Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:31:23.163Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:31:23.965Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:31:24.471Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:31:25.546Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:31:26.203Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:31:26.901Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:31:28.076Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:31:29.319Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:31:30.395Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:31:31.457Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:31:33.214Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:31:34.381Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:31:35.852Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:31:37.547Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:31:39.085Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:31:40.497Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:31:41.300Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:31:41.893Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:31:42.982Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:31:43.744Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:31:44.473Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:31:46.252Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:31:47.160Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:31:47.198Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:31:47.199Z] Migration finished successfully.
+[2025-11-11T04:31:47.211Z] Connections closed.
+[2025-11-11T04:31:50.940Z] Connected to MongoDB
+[2025-11-11T04:31:50.960Z] Connected to MySQL
+[2025-11-11T04:31:51.138Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:31:52.855Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:31:54.419Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:31:55.245Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:31:55.728Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:31:56.571Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:31:57.378Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:31:58.149Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:31:58.497Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:31:58.781Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:31:59.240Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:31:59.945Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:32:00.460Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:32:01.231Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:32:02.145Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:32:03.376Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:32:04.195Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:32:04.735Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:32:05.357Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:32:06.118Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:32:06.999Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:32:07.787Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:32:08.548Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:32:09.221Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:32:09.905Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:32:11.875Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:32:13.480Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:32:14.565Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:32:15.965Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:32:17.213Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:32:18.672Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:32:19.757Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:32:21.445Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:32:22.454Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:32:23.104Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:32:24.114Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:32:25.436Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:32:27.130Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:32:28.604Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:32:30.824Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:32:31.674Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:32:32.200Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:32:33.312Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:32:34.050Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:32:34.785Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:32:35.937Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:32:36.671Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:32:38.889Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:32:39.737Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:32:40.636Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:32:41.779Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:32:42.582Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:32:43.449Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:32:44.367Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:32:45.867Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:32:47.029Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:32:48.480Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:32:49.784Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:32:50.939Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:32:52.418Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:32:53.191Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:32:53.848Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:32:55.110Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:32:55.907Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:32:56.808Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:32:57.717Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:32:58.340Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:32:58.377Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:32:58.378Z] Migration finished successfully.
+[2025-11-11T04:32:58.389Z] Connections closed.
+[2025-11-11T04:33:00.959Z] Connected to MongoDB
+[2025-11-11T04:33:00.982Z] Connected to MySQL
+[2025-11-11T04:33:01.239Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:33:02.065Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:33:02.943Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:33:03.879Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:33:04.435Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:33:05.013Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:33:06.062Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:33:06.845Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:33:07.251Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:33:07.669Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:33:08.017Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:33:08.573Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:33:09.191Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:33:09.926Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:33:10.574Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:33:11.860Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:33:13.118Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:33:13.953Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:33:14.829Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:33:15.418Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:33:16.174Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:33:16.892Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:33:17.559Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:33:18.218Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:33:18.900Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:33:19.715Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:33:20.638Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:33:21.287Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:33:22.424Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:33:23.346Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:33:24.362Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:33:25.363Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:33:26.303Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:33:27.306Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:33:28.033Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:33:29.059Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:33:30.626Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:33:32.080Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:33:33.796Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:33:35.452Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:33:36.142Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:33:36.625Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:33:37.239Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:33:37.923Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:33:38.540Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:33:39.591Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:33:40.144Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:33:41.941Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:33:42.724Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:33:43.840Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:33:45.070Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:33:46.231Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:33:47.183Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:33:48.106Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:33:49.186Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:33:49.897Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:33:51.067Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:33:52.017Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:33:52.852Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:33:53.715Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:33:54.350Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:33:54.900Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:33:55.702Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:33:56.393Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:33:57.018Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:33:57.834Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:33:58.519Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:33:58.553Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:33:58.554Z] Migration finished successfully.
+[2025-11-11T04:33:58.568Z] Connections closed.
+[2025-11-11T04:34:02.010Z] Connected to MongoDB
+[2025-11-11T04:34:02.031Z] Connected to MySQL
+[2025-11-11T04:34:02.196Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:34:03.010Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:34:03.587Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:34:04.258Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:34:04.852Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:34:05.475Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:34:06.246Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:34:07.189Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:34:07.521Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:34:08.049Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:34:08.544Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:34:09.676Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:34:10.466Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:34:11.277Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:34:12.122Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:34:13.440Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:34:14.373Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:34:15.073Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:34:15.612Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:34:16.273Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:34:17.485Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:34:18.646Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:34:19.626Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:34:20.775Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:34:21.611Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:34:22.872Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:34:23.682Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:34:24.445Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:34:25.386Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:34:26.006Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:34:26.962Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:34:28.285Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:34:29.343Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:34:30.278Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:34:31.153Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:34:32.307Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:34:33.842Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:34:35.295Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:34:37.026Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:34:38.446Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:34:39.350Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:34:40.088Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:34:40.609Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:34:40.987Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:34:41.401Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:34:42.417Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:34:43.036Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:34:44.520Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:34:45.495Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:34:46.775Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:34:47.923Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:34:48.997Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:34:49.820Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:34:50.813Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:34:52.342Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:34:53.131Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:34:54.501Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:34:55.526Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:34:56.380Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:34:57.250Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:34:57.731Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:34:58.191Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:34:58.905Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:34:59.608Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:35:00.342Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:35:00.962Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:35:01.543Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:35:01.576Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:35:01.577Z] Migration finished successfully.
+[2025-11-11T04:35:01.585Z] Connections closed.
+[2025-11-11T04:35:03.227Z] Connected to MongoDB
+[2025-11-11T04:35:03.258Z] Connected to MySQL
+[2025-11-11T04:35:03.433Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:35:04.211Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:35:04.697Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:35:05.173Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:35:05.532Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:35:06.015Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:35:06.576Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:35:07.037Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:35:07.287Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:35:07.522Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:35:07.783Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:35:08.238Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:35:08.674Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:35:09.370Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:35:09.867Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:35:10.700Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:35:11.341Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:35:11.858Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:35:12.432Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:35:12.742Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:35:13.528Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:35:14.402Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:35:15.260Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:35:16.340Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:35:17.415Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:35:18.744Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:35:19.530Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:35:20.178Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:35:21.649Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:35:22.381Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:35:23.098Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:35:24.028Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:35:25.066Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:35:25.893Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:35:26.655Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:35:27.346Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:35:28.553Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:35:29.913Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:35:30.951Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:35:32.360Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:35:33.104Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:35:33.579Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:35:34.350Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:35:35.028Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:35:35.880Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:35:36.611Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:35:37.184Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:35:38.441Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:35:39.303Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:35:40.308Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:35:41.145Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:35:42.014Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:35:43.197Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:35:44.398Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:35:45.919Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:35:46.828Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:35:48.264Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:35:49.660Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:35:50.773Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:35:51.508Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:35:52.010Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:35:52.552Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:35:53.235Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:35:53.883Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:35:54.518Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:35:55.234Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:35:55.726Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:35:55.772Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:35:55.773Z] Migration finished successfully.
+[2025-11-11T04:35:55.781Z] Connections closed.
+[2025-11-11T04:35:57.960Z] Connected to MongoDB
+[2025-11-11T04:35:57.980Z] Connected to MySQL
+[2025-11-11T04:35:58.136Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:35:58.885Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:35:59.478Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:35:59.995Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:36:00.450Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:36:00.800Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:36:01.314Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:36:01.865Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:36:02.063Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:36:02.300Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:36:02.625Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:36:03.153Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:36:03.728Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:36:04.474Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:36:05.030Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:36:05.913Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:36:06.585Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:36:07.067Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:36:07.886Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:36:08.258Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:36:08.902Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:36:09.711Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:36:10.300Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:36:10.970Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:36:11.772Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:36:12.869Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:36:14.017Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:36:14.749Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:36:16.083Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:36:16.732Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:36:17.535Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:36:18.652Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:36:19.650Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:36:20.526Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:36:21.218Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:36:22.076Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:36:23.147Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:36:24.409Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:36:25.568Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:36:26.850Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:36:27.600Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:36:28.059Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:36:28.727Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:36:29.141Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:36:29.502Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:36:30.426Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:36:31.112Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:36:32.154Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:36:32.706Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:36:33.722Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:36:34.676Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:36:35.415Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:36:36.201Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:36:37.176Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:36:38.398Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:36:39.101Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:36:40.073Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:36:41.130Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:36:42.009Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:36:42.978Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:36:43.507Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:36:44.070Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:36:44.694Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:36:45.413Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:36:46.111Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:36:46.820Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:36:47.328Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:36:47.365Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:36:47.366Z] Migration finished successfully.
+[2025-11-11T04:36:47.379Z] Connections closed.
+[2025-11-11T04:36:49.750Z] Connected to MongoDB
+[2025-11-11T04:36:49.788Z] Connected to MySQL
+[2025-11-11T04:36:49.943Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:36:50.890Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:36:51.463Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:36:52.071Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:36:52.601Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:36:53.298Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:36:53.880Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:36:54.481Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:36:54.729Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:36:55.083Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:36:55.468Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:36:55.966Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:36:56.399Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:36:57.092Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:36:57.549Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:36:58.517Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:36:59.029Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:36:59.408Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:36:59.930Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:37:00.313Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:37:00.850Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:37:01.681Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:37:02.436Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:37:03.085Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:37:03.699Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:37:05.062Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:37:05.779Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:37:06.330Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:37:07.319Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:37:07.974Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:37:08.705Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:37:09.682Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:37:10.524Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:37:11.337Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:37:12.098Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:37:13.097Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:37:14.271Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:37:15.338Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:37:16.522Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:37:17.979Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:37:18.786Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:37:19.259Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:37:19.721Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:37:20.203Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:37:20.466Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:37:21.107Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:37:21.509Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:37:22.402Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:37:23.157Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:37:23.933Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:37:24.715Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:37:25.339Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:37:26.080Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:37:26.920Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:37:28.086Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:37:28.815Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:37:29.876Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:37:30.834Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:37:31.796Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:37:32.638Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:37:33.116Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:37:33.584Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:37:34.482Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:37:35.168Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:37:35.735Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:37:36.551Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:37:37.056Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:37:37.089Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:37:37.090Z] Migration finished successfully.
+[2025-11-11T04:37:37.099Z] Connections closed.
+[2025-11-11T04:37:38.432Z] Connected to MongoDB
+[2025-11-11T04:37:38.451Z] Connected to MySQL
+[2025-11-11T04:37:38.689Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:37:39.600Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:37:40.108Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:37:40.891Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:37:41.439Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:37:42.105Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:37:42.769Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:37:43.499Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:37:43.868Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:37:44.167Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:37:44.448Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:37:45.020Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:37:45.464Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:37:46.457Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:37:47.053Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:37:47.939Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:37:48.826Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:37:49.384Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:37:49.895Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:37:50.361Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:37:51.312Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:37:52.320Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:37:53.075Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:37:53.713Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:37:54.329Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:37:55.282Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:37:55.861Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:37:56.538Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:37:57.372Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:37:57.834Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:37:58.642Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:37:59.605Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:38:00.305Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:38:00.946Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:38:01.492Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:38:02.205Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:38:03.187Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:38:04.136Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:38:05.170Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:38:06.228Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:38:06.944Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:38:07.324Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:38:07.770Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:38:08.088Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:38:08.464Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:38:08.936Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:38:09.372Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:38:10.113Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:38:10.607Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:38:11.258Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:38:12.298Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:38:13.106Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:38:13.967Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:38:14.899Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:38:16.157Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:38:16.985Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:38:18.197Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:38:19.101Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:38:20.004Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:38:21.036Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:38:21.439Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:38:22.038Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:38:22.956Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:38:23.750Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:38:24.688Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:38:25.419Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:38:26.094Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:38:26.127Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:38:26.128Z] Migration finished successfully.
+[2025-11-11T04:38:26.135Z] Connections closed.
+[2025-11-11T04:38:27.402Z] Connected to MongoDB
+[2025-11-11T04:38:27.430Z] Connected to MySQL
+[2025-11-11T04:38:27.642Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:38:28.612Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:38:29.207Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:38:29.865Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:38:30.258Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:38:30.786Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:38:31.503Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:38:32.076Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:38:32.413Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:38:32.637Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:38:33.001Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:38:33.561Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:38:33.929Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:38:34.764Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:38:35.294Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:38:36.284Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:38:36.783Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:38:37.529Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:38:38.555Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:38:39.309Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:38:40.334Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:38:41.181Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:38:42.267Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:38:42.962Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:38:43.658Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:38:44.523Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:38:45.157Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:38:45.735Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:38:46.678Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:38:47.637Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:38:48.434Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:38:49.223Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:38:49.969Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:38:50.804Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:38:51.521Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:38:52.770Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:38:54.561Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:38:56.831Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:38:58.736Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:39:00.620Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:39:01.745Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:39:02.494Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:39:03.077Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:39:03.705Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:39:04.385Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:39:05.208Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:39:06.060Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:39:07.188Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:39:08.156Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:39:09.026Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:39:10.049Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:39:10.985Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:39:11.859Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:39:12.852Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:39:13.974Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:39:14.893Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:39:16.663Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:39:17.979Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:39:19.027Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:39:20.054Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:39:21.013Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:39:21.510Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:39:22.684Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:39:24.293Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:39:25.224Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:39:26.111Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:39:27.416Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:39:27.479Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:39:27.482Z] Migration finished successfully.
+[2025-11-11T04:39:27.510Z] Connections closed.
+[2025-11-11T04:39:31.719Z] Connected to MongoDB
+[2025-11-11T04:39:31.739Z] Connected to MySQL
+[2025-11-11T04:39:31.913Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:39:32.680Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:39:33.199Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:39:34.131Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:39:34.785Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:39:35.299Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:39:35.904Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:39:36.938Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:39:37.226Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:39:37.665Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:39:38.119Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:39:39.022Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:39:39.407Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:39:40.174Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:39:40.685Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:39:41.732Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:39:42.468Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:39:42.820Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:39:43.326Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:39:43.828Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:39:44.535Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:39:45.384Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:39:46.245Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:39:47.151Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:39:47.846Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:39:48.868Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:39:49.797Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:39:50.627Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:39:51.402Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:39:52.324Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:39:53.111Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:39:54.048Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:39:55.705Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:39:56.450Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:39:57.187Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:39:58.774Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:40:00.242Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:40:02.646Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:40:04.569Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:40:06.775Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:40:07.855Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:40:08.520Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:40:09.853Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:40:10.624Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:40:11.467Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:40:12.917Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:40:13.657Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:40:14.890Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:40:15.685Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:40:16.664Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:40:17.830Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:40:18.872Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:40:19.902Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:40:20.994Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:40:22.314Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:40:23.337Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:40:24.889Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:40:26.382Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:40:27.455Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:40:29.071Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:40:29.752Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:40:30.699Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:40:32.142Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:40:32.841Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:40:33.555Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:40:34.567Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:40:35.176Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:40:35.229Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:40:35.230Z] Migration finished successfully.
+[2025-11-11T04:40:35.241Z] Connections closed.
+[2025-11-11T04:40:38.275Z] Connected to MongoDB
+[2025-11-11T04:40:38.323Z] Connected to MySQL
+[2025-11-11T04:40:38.458Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:40:39.243Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:40:39.768Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:40:40.313Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:40:40.750Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:40:41.373Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:40:41.858Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:40:42.345Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:40:42.626Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:40:42.818Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:40:43.150Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:40:43.543Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:40:43.943Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:40:44.463Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:40:44.890Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:40:45.824Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:40:46.343Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:40:46.677Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:40:47.158Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:40:47.584Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:40:48.059Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:40:48.625Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:40:49.094Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:40:49.723Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:40:50.376Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:40:51.600Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:40:52.647Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:40:53.368Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:40:54.156Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:40:54.781Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:40:56.076Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:40:57.428Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:40:59.445Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:41:00.911Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:41:01.812Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:41:03.499Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:41:05.742Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:41:08.053Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:41:10.580Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:41:12.801Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:41:13.733Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:41:14.464Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:41:15.206Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:41:15.761Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:41:16.213Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:41:16.953Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:41:17.584Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:41:18.865Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:41:19.606Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:41:20.532Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:41:21.567Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:41:22.486Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:41:23.423Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:41:24.650Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:41:25.906Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:41:27.103Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:41:28.097Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:41:29.076Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:41:30.427Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:41:31.200Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:41:31.767Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:41:32.417Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:41:33.342Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:41:33.986Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:41:34.527Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:41:35.510Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:41:36.245Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:41:36.270Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:41:36.271Z] Migration finished successfully.
+[2025-11-11T04:41:36.283Z] Connections closed.
+[2025-11-11T04:41:39.721Z] Connected to MongoDB
+[2025-11-11T04:41:39.754Z] Connected to MySQL
+[2025-11-11T04:41:39.920Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:41:40.784Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:41:41.382Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:41:41.933Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:41:42.452Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:41:42.814Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:41:43.360Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:41:43.939Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:41:44.202Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:41:44.437Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:41:44.927Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:41:45.648Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:41:46.095Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:41:46.853Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:41:47.525Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:41:48.609Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:41:49.734Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:41:50.298Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:41:51.004Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:41:51.485Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:41:52.418Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:41:53.336Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:41:54.039Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:41:54.773Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:41:55.561Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:41:56.857Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:41:58.155Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:41:58.938Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:42:00.696Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:42:01.480Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:42:02.610Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:42:03.843Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:42:05.088Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:42:06.079Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:42:06.892Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:42:08.154Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:42:10.316Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:42:12.315Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:42:14.190Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:42:15.810Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:42:16.703Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:42:17.323Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:42:17.951Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:42:18.494Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:42:19.106Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:42:19.901Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:42:20.819Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:42:21.877Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:42:22.578Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:42:23.626Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:42:24.957Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:42:26.110Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:42:27.419Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:42:28.781Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:42:30.662Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:42:31.853Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:42:33.845Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:42:35.501Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:42:37.458Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:42:38.937Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:42:40.098Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:42:40.781Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:42:41.654Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:42:42.326Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:42:42.898Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:42:43.879Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:42:44.540Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:42:44.575Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:42:44.576Z] Migration finished successfully.
+[2025-11-11T04:42:44.588Z] Connections closed.
+[2025-11-11T04:42:47.226Z] Connected to MongoDB
+[2025-11-11T04:42:47.245Z] Connected to MySQL
+[2025-11-11T04:42:47.442Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:42:48.388Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:42:49.052Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:42:49.733Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:42:50.250Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:42:50.977Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:42:51.512Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:42:52.179Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:42:52.638Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:42:52.934Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:42:53.373Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:42:53.828Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:42:54.283Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:42:54.986Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:42:55.721Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:42:56.813Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:42:57.529Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:42:58.102Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:42:58.859Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:42:59.465Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:43:00.285Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:43:01.134Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:43:01.788Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:43:02.517Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:43:03.410Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:43:04.617Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:43:05.463Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:43:06.137Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:43:07.326Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:43:08.018Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:43:09.029Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:43:10.100Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:43:11.069Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:43:11.976Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:43:13.403Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:43:15.234Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:43:17.121Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:43:18.740Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:43:20.243Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:43:21.872Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:43:23.093Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:43:23.850Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:43:24.517Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:43:25.047Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:43:25.394Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:43:26.203Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:43:26.873Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:43:28.281Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:43:29.294Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:43:30.569Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:43:31.666Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:43:32.915Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:43:34.006Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:43:35.379Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:43:37.053Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:43:38.138Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:43:39.905Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:43:41.502Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:43:42.934Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:43:44.107Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:43:44.909Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:43:45.638Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:43:46.699Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:43:47.503Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:43:48.275Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:43:49.317Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:43:50.108Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:43:50.128Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:43:50.129Z] Migration finished successfully.
+[2025-11-11T04:43:50.135Z] Connections closed.
+[2025-11-11T04:43:52.312Z] Connected to MongoDB
+[2025-11-11T04:43:52.331Z] Connected to MySQL
+[2025-11-11T04:43:52.543Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:43:53.316Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:43:53.871Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:43:54.439Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:43:55.021Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:43:55.638Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:43:56.164Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:43:56.964Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:43:57.418Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:43:57.594Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:43:58.117Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:43:58.758Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:43:59.207Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:44:00.054Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:44:01.053Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:44:02.597Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:44:03.337Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:44:04.177Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:44:04.956Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:44:05.573Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:44:06.611Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:44:07.863Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:44:09.085Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:44:09.800Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:44:11.202Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:44:12.897Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:44:14.246Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:44:15.143Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:44:16.386Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:44:17.780Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:44:19.377Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:44:21.245Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:44:22.591Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:44:23.498Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:44:24.222Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:44:25.285Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:44:26.884Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:44:28.547Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:44:30.304Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:44:32.350Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:44:33.434Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:44:34.416Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:44:35.121Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:44:35.823Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:44:36.677Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:44:37.231Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:44:37.839Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:44:39.056Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:44:40.125Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:44:41.343Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:44:42.464Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:44:43.770Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:44:44.975Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:44:46.312Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:44:48.438Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:44:49.797Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:44:51.746Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:44:53.286Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:44:54.181Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:44:55.351Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:44:56.176Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:44:56.928Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:44:57.992Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:44:58.973Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:44:59.714Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:45:00.816Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:45:01.589Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:45:01.624Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:45:01.625Z] Migration finished successfully.
+[2025-11-11T04:45:01.641Z] Connections closed.
+[2025-11-11T04:45:05.196Z] Connected to MongoDB
+[2025-11-11T04:45:05.217Z] Connected to MySQL
+[2025-11-11T04:45:05.389Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:45:06.337Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:45:06.860Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:45:07.419Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:45:07.803Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:45:08.343Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:45:08.966Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:45:09.669Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:45:10.014Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:45:10.259Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:45:10.879Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:45:11.667Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:45:12.175Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:45:12.799Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:45:13.338Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:45:14.386Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:45:14.939Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:45:15.293Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:45:15.861Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:45:16.421Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:45:17.153Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:45:17.889Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:45:18.445Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:45:19.109Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:45:20.288Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:45:21.571Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:45:22.448Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:45:23.127Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:45:23.999Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:45:24.763Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:45:25.718Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:45:26.892Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:45:28.010Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:45:28.890Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:45:29.676Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:45:30.869Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:45:32.530Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:45:33.998Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:45:35.367Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:45:37.346Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:45:38.148Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:45:38.750Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:45:39.354Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:45:39.882Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:45:40.406Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:45:41.166Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:45:41.767Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:45:42.949Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:45:43.907Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:45:44.993Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:45:46.365Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:45:47.375Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:45:48.310Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:45:49.489Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:45:50.813Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:45:51.700Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:45:53.142Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:45:54.361Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:45:55.442Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:45:56.609Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:45:57.275Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:45:57.784Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:45:58.844Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:45:59.806Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:46:00.699Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:46:01.681Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:46:02.563Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:46:02.618Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:46:02.619Z] Migration finished successfully.
+[2025-11-11T04:46:02.633Z] Connections closed.
+[2025-11-11T04:46:06.678Z] Connected to MongoDB
+[2025-11-11T04:46:06.703Z] Connected to MySQL
+[2025-11-11T04:46:06.859Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:46:07.708Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:46:08.547Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:46:09.056Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:46:09.414Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:46:09.934Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:46:10.413Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:46:10.945Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:46:11.226Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:46:11.562Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:46:11.973Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:46:12.517Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:46:12.908Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:46:13.513Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:46:14.126Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:46:15.421Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:46:16.041Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:46:16.518Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:46:17.131Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:46:17.581Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:46:18.370Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:46:19.285Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:46:20.202Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:46:21.162Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:46:21.833Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:46:22.590Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:46:23.330Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:46:24.197Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:46:25.433Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:46:26.229Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:46:27.395Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:46:28.793Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:46:30.176Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:46:31.192Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:46:32.090Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:46:33.202Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:46:35.229Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:46:37.364Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:46:39.423Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:46:41.193Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:46:42.219Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:46:42.872Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:46:43.670Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:46:44.333Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:46:44.830Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:46:45.793Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:46:46.472Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:46:47.613Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:46:48.637Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:46:49.547Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:46:50.357Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:46:51.146Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:46:51.859Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:46:52.584Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:46:53.618Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:46:54.360Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:46:55.573Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:46:56.551Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:46:57.655Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:46:58.845Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:46:59.597Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:47:00.169Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:47:01.577Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:47:02.599Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:47:03.690Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:47:04.624Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:47:05.337Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:47:05.359Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:47:05.360Z] Migration finished successfully.
+[2025-11-11T04:47:05.374Z] Connections closed.
+[2025-11-11T04:47:07.059Z] Connected to MongoDB
+[2025-11-11T04:47:07.080Z] Connected to MySQL
+[2025-11-11T04:47:07.232Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:47:08.298Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:47:08.695Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:47:09.458Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:47:09.799Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:47:10.286Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:47:10.708Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:47:11.286Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:47:11.518Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:47:11.693Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:47:12.022Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:47:12.496Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:47:12.851Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:47:13.500Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:47:14.163Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:47:14.968Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:47:15.839Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:47:16.645Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:47:17.151Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:47:17.784Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:47:18.536Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:47:19.462Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:47:20.239Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:47:20.983Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:47:21.652Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:47:22.706Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:47:23.393Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:47:24.105Z] Batch inserted. Total processed: 54000
+[2025-11-11T04:47:24.791Z] Batch inserted. Total processed: 56000
+[2025-11-11T04:47:25.736Z] Batch inserted. Total processed: 58000
+[2025-11-11T04:47:26.688Z] Batch inserted. Total processed: 60000
+[2025-11-11T04:47:27.714Z] Batch inserted. Total processed: 62000
+[2025-11-11T04:47:29.323Z] Batch inserted. Total processed: 64000
+[2025-11-11T04:47:30.119Z] Batch inserted. Total processed: 66000
+[2025-11-11T04:47:31.021Z] Batch inserted. Total processed: 68000
+[2025-11-11T04:47:32.340Z] Batch inserted. Total processed: 70000
+[2025-11-11T04:47:33.893Z] Batch inserted. Total processed: 72000
+[2025-11-11T04:47:35.143Z] Batch inserted. Total processed: 74000
+[2025-11-11T04:47:36.385Z] Batch inserted. Total processed: 76000
+[2025-11-11T04:47:38.157Z] Batch inserted. Total processed: 78000
+[2025-11-11T04:47:39.106Z] Batch inserted. Total processed: 80000
+[2025-11-11T04:47:39.834Z] Batch inserted. Total processed: 82000
+[2025-11-11T04:47:40.468Z] Batch inserted. Total processed: 84000
+[2025-11-11T04:47:40.796Z] Batch inserted. Total processed: 86000
+[2025-11-11T04:47:41.309Z] Batch inserted. Total processed: 88000
+[2025-11-11T04:47:42.010Z] Batch inserted. Total processed: 90000
+[2025-11-11T04:47:42.376Z] Batch inserted. Total processed: 92000
+[2025-11-11T04:47:43.631Z] Batch inserted. Total processed: 94000
+[2025-11-11T04:47:44.614Z] Batch inserted. Total processed: 96000
+[2025-11-11T04:47:45.771Z] Batch inserted. Total processed: 98000
+[2025-11-11T04:47:47.162Z] Batch inserted. Total processed: 100000
+[2025-11-11T04:47:48.099Z] Batch inserted. Total processed: 102000
+[2025-11-11T04:47:48.888Z] Batch inserted. Total processed: 104000
+[2025-11-11T04:47:50.000Z] Batch inserted. Total processed: 106000
+[2025-11-11T04:47:51.638Z] Batch inserted. Total processed: 108000
+[2025-11-11T04:47:52.746Z] Batch inserted. Total processed: 110000
+[2025-11-11T04:47:54.368Z] Batch inserted. Total processed: 112000
+[2025-11-11T04:47:55.725Z] Batch inserted. Total processed: 114000
+[2025-11-11T04:47:56.956Z] Batch inserted. Total processed: 116000
+[2025-11-11T04:47:58.392Z] Batch inserted. Total processed: 118000
+[2025-11-11T04:47:59.121Z] Batch inserted. Total processed: 120000
+[2025-11-11T04:47:59.803Z] Batch inserted. Total processed: 122000
+[2025-11-11T04:48:01.124Z] Batch inserted. Total processed: 124000
+[2025-11-11T04:48:01.928Z] Batch inserted. Total processed: 126000
+[2025-11-11T04:48:02.788Z] Batch inserted. Total processed: 128000
+[2025-11-11T04:48:03.630Z] Batch inserted. Total processed: 130000
+[2025-11-11T04:48:04.307Z] Batch inserted. Total processed: 132000
+[2025-11-11T04:48:04.339Z] Final batch inserted. Total processed: 132116
+[2025-11-11T04:48:04.339Z] Migration finished successfully.
+[2025-11-11T04:48:04.348Z] Connections closed.
+[2025-11-11T04:48:05.421Z] Connected to MongoDB
+[2025-11-11T04:48:05.460Z] Connected to MySQL
+[2025-11-11T04:48:05.615Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T04:48:06.370Z] Batch inserted. Total processed: 2000
+[2025-11-11T04:48:06.831Z] Batch inserted. Total processed: 4000
+[2025-11-11T04:48:07.423Z] Batch inserted. Total processed: 6000
+[2025-11-11T04:48:07.881Z] Batch inserted. Total processed: 8000
+[2025-11-11T04:48:08.486Z] Batch inserted. Total processed: 10000
+[2025-11-11T04:48:09.022Z] Batch inserted. Total processed: 12000
+[2025-11-11T04:48:09.690Z] Batch inserted. Total processed: 14000
+[2025-11-11T04:48:10.070Z] Batch inserted. Total processed: 16000
+[2025-11-11T04:48:10.363Z] Batch inserted. Total processed: 18000
+[2025-11-11T04:48:10.696Z] Batch inserted. Total processed: 20000
+[2025-11-11T04:48:11.223Z] Batch inserted. Total processed: 22000
+[2025-11-11T04:48:11.578Z] Batch inserted. Total processed: 24000
+[2025-11-11T04:48:12.281Z] Batch inserted. Total processed: 26000
+[2025-11-11T04:48:13.041Z] Batch inserted. Total processed: 28000
+[2025-11-11T04:48:14.068Z] Batch inserted. Total processed: 30000
+[2025-11-11T04:48:14.874Z] Batch inserted. Total processed: 32000
+[2025-11-11T04:48:15.725Z] Batch inserted. Total processed: 34000
+[2025-11-11T04:48:16.482Z] Batch inserted. Total processed: 36000
+[2025-11-11T04:48:17.002Z] Batch inserted. Total processed: 38000
+[2025-11-11T04:48:17.539Z] Batch inserted. Total processed: 40000
+[2025-11-11T04:48:18.472Z] Batch inserted. Total processed: 42000
+[2025-11-11T04:48:19.312Z] Batch inserted. Total processed: 44000
+[2025-11-11T04:48:20.197Z] Batch inserted. Total processed: 46000
+[2025-11-11T04:48:21.008Z] Batch inserted. Total processed: 48000
+[2025-11-11T04:48:22.010Z] Batch inserted. Total processed: 50000
+[2025-11-11T04:48:22.811Z] Batch inserted. Total processed: 52000
+[2025-11-11T04:53:07.647Z] Connected to MongoDB
+[2025-11-11T04:53:07.648Z] Connected to MySQL
+[2025-11-11T04:53:07.982Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:10.973Z] Connected to MongoDB
+[2025-11-11T04:53:10.976Z] Connected to MySQL
+[2025-11-11T04:53:11.244Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:14.132Z] Connected to MongoDB
+[2025-11-11T04:53:14.134Z] Connected to MySQL
+[2025-11-11T04:53:14.357Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:17.379Z] Connected to MongoDB
+[2025-11-11T04:53:17.381Z] Connected to MySQL
+[2025-11-11T04:53:17.625Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:20.807Z] Connected to MongoDB
+[2025-11-11T04:53:20.809Z] Connected to MySQL
+[2025-11-11T04:53:21.010Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:24.014Z] Connected to MongoDB
+[2025-11-11T04:53:24.016Z] Connected to MySQL
+[2025-11-11T04:53:24.242Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:27.324Z] Connected to MongoDB
+[2025-11-11T04:53:27.330Z] Connected to MySQL
+[2025-11-11T04:53:27.593Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:30.576Z] Connected to MongoDB
+[2025-11-11T04:53:30.577Z] Connected to MySQL
+[2025-11-11T04:53:30.768Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:33.770Z] Connected to MongoDB
+[2025-11-11T04:53:33.771Z] Connected to MySQL
+[2025-11-11T04:53:33.961Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:53:37.074Z] Connected to MongoDB
+[2025-11-11T04:53:37.076Z] Connected to MySQL
+[2025-11-11T04:53:37.311Z] ❌ Fatal error: Table 'ivo-data-group.desa' doesn't exist
+[2025-11-11T04:54:27.190Z] Connected to MongoDB
+[2025-11-11T04:54:27.192Z] Connected to MySQL
+[2025-11-11T04:54:27.997Z] Inserted total: 2000 records
+[2025-11-11T04:54:28.798Z] Inserted total: 4000 records
+[2025-11-11T04:54:29.448Z] Inserted total: 6000 records
+[2025-11-11T04:54:30.271Z] Inserted total: 8000 records
+[2025-11-11T04:54:31.061Z] Inserted total: 10000 records
+[2025-11-11T04:54:32.159Z] Inserted total: 12000 records
+[2025-11-11T04:54:33.034Z] Inserted total: 14000 records
+[2025-11-11T04:54:33.639Z] Inserted total: 16000 records
+[2025-11-11T04:54:34.340Z] Inserted total: 18000 records
+[2025-11-11T04:54:35.710Z] Inserted total: 20000 records
+[2025-11-11T04:54:36.994Z] Inserted total: 22000 records
+[2025-11-11T04:54:38.589Z] Inserted total: 24000 records
+[2025-11-11T04:54:40.056Z] Inserted total: 26000 records
+[2025-11-11T04:54:40.809Z] Inserted total: 28000 records
+[2025-11-11T04:54:41.307Z] Inserted total: 30000 records
+[2025-11-11T04:54:41.731Z] Inserted total: 32000 records
+[2025-11-11T04:54:42.196Z] Inserted total: 34000 records
+[2025-11-11T04:54:42.592Z] Inserted total: 36000 records
+[2025-11-11T04:54:43.407Z] Inserted total: 38000 records
+[2025-11-11T04:54:44.004Z] Inserted total: 40000 records
+[2025-11-11T04:54:45.548Z] Inserted total: 42000 records
+[2025-11-11T04:54:46.358Z] Inserted total: 44000 records
+[2025-11-11T04:54:47.274Z] Inserted total: 46000 records
+[2025-11-11T04:54:48.110Z] Inserted total: 48000 records
+[2025-11-11T04:54:48.810Z] Inserted total: 50000 records
+[2025-11-11T04:54:49.667Z] Inserted total: 52000 records
+[2025-11-11T04:54:50.465Z] Inserted total: 54000 records
+[2025-11-11T04:54:51.557Z] Inserted total: 56000 records
+[2025-11-11T04:54:52.486Z] Inserted total: 58000 records
+[2025-11-11T04:54:53.443Z] Inserted total: 60000 records
+[2025-11-11T04:54:54.372Z] Inserted total: 62000 records
+[2025-11-11T04:54:55.219Z] Inserted total: 64000 records
+[2025-11-11T04:54:55.861Z] Inserted total: 66000 records
+[2025-11-11T04:54:56.299Z] Inserted total: 68000 records
+[2025-11-11T04:54:56.822Z] Inserted total: 70000 records
+[2025-11-11T04:54:57.836Z] Inserted total: 72000 records
+[2025-11-11T04:54:58.488Z] Inserted total: 74000 records
+[2025-11-11T04:54:59.278Z] Inserted total: 76000 records
+[2025-11-11T04:55:00.505Z] Inserted total: 78000 records
+[2025-11-11T04:55:01.335Z] Inserted total: 80000 records
+[2025-11-11T04:55:01.375Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:03.942Z] Connected to MongoDB
+[2025-11-11T04:55:03.944Z] Connected to MySQL
+[2025-11-11T04:55:03.989Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:07.180Z] Connected to MongoDB
+[2025-11-11T04:55:07.182Z] Connected to MySQL
+[2025-11-11T04:55:07.249Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:10.386Z] Connected to MongoDB
+[2025-11-11T04:55:10.387Z] Connected to MySQL
+[2025-11-11T04:55:10.481Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:13.588Z] Connected to MongoDB
+[2025-11-11T04:55:13.590Z] Connected to MySQL
+[2025-11-11T04:55:13.683Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:16.881Z] Connected to MongoDB
+[2025-11-11T04:55:16.882Z] Connected to MySQL
+[2025-11-11T04:55:17.007Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:55:20.260Z] Connected to MongoDB
+[2025-11-11T04:55:20.262Z] Connected to MySQL
+[2025-11-11T04:55:20.325Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:57:02.535Z] Connected to MongoDB
+[2025-11-11T04:57:02.537Z] Connected to MySQL
+[2025-11-11T04:57:02.652Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:57:06.067Z] Connected to MongoDB
+[2025-11-11T04:57:06.069Z] Connected to MySQL
+[2025-11-11T04:57:06.135Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:57:08.995Z] Connected to MongoDB
+[2025-11-11T04:57:08.997Z] Connected to MySQL
+[2025-11-11T04:57:09.113Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:57:12.228Z] Connected to MongoDB
+[2025-11-11T04:57:12.230Z] Connected to MySQL
+[2025-11-11T04:57:12.343Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T04:57:15.464Z] Connected to MongoDB
+[2025-11-11T04:57:15.466Z] Connected to MySQL
+[2025-11-11T04:57:15.547Z] ❌ Fatal error: Cannot read properties of null (reading 'toString')
+[2025-11-11T06:18:36.953Z] Connected to MongoDB
+[2025-11-11T06:18:36.977Z] Connected to MySQL
+[2025-11-11T06:18:36.979Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:18:36.983Z] Connections closed.
+[2025-11-11T06:19:49.386Z] Connected to MongoDB
+[2025-11-11T06:19:49.403Z] Connected to MySQL
+[2025-11-11T06:19:49.404Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:19:49.407Z] Connections closed.
+[2025-11-11T06:19:52.524Z] Connected to MongoDB
+[2025-11-11T06:19:52.542Z] Connected to MySQL
+[2025-11-11T06:19:52.543Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:19:52.546Z] Connections closed.
+[2025-11-11T06:19:55.766Z] Connected to MongoDB
+[2025-11-11T06:19:55.787Z] Connected to MySQL
+[2025-11-11T06:19:55.789Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:19:55.793Z] Connections closed.
+[2025-11-11T06:19:58.975Z] Connected to MongoDB
+[2025-11-11T06:19:59.000Z] Connected to MySQL
+[2025-11-11T06:19:59.002Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:19:59.008Z] Connections closed.
+[2025-11-11T06:20:02.208Z] Connected to MongoDB
+[2025-11-11T06:20:02.229Z] Connected to MySQL
+[2025-11-11T06:20:02.231Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:02.235Z] Connections closed.
+[2025-11-11T06:20:05.543Z] Connected to MongoDB
+[2025-11-11T06:20:05.562Z] Connected to MySQL
+[2025-11-11T06:20:05.563Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:05.567Z] Connections closed.
+[2025-11-11T06:20:08.648Z] Connected to MongoDB
+[2025-11-11T06:20:08.665Z] Connected to MySQL
+[2025-11-11T06:20:08.666Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:08.670Z] Connections closed.
+[2025-11-11T06:20:11.858Z] Connected to MongoDB
+[2025-11-11T06:20:11.875Z] Connected to MySQL
+[2025-11-11T06:20:11.877Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:11.880Z] Connections closed.
+[2025-11-11T06:20:15.144Z] Connected to MongoDB
+[2025-11-11T06:20:15.169Z] Connected to MySQL
+[2025-11-11T06:20:15.171Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:15.174Z] Connections closed.
+[2025-11-11T06:20:18.284Z] Connected to MongoDB
+[2025-11-11T06:20:18.301Z] Connected to MySQL
+[2025-11-11T06:20:18.302Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:18.305Z] Connections closed.
+[2025-11-11T06:20:21.461Z] Connected to MongoDB
+[2025-11-11T06:20:21.487Z] Connected to MySQL
+[2025-11-11T06:20:21.488Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:21.491Z] Connections closed.
+[2025-11-11T06:20:24.706Z] Connected to MongoDB
+[2025-11-11T06:20:24.723Z] Connected to MySQL
+[2025-11-11T06:20:24.724Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:24.727Z] Connections closed.
+[2025-11-11T06:20:27.936Z] Connected to MongoDB
+[2025-11-11T06:20:27.953Z] Connected to MySQL
+[2025-11-11T06:20:27.955Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:27.958Z] Connections closed.
+[2025-11-11T06:20:31.141Z] Connected to MongoDB
+[2025-11-11T06:20:31.160Z] Connected to MySQL
+[2025-11-11T06:20:31.162Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:31.165Z] Connections closed.
+[2025-11-11T06:20:34.348Z] Connected to MongoDB
+[2025-11-11T06:20:34.365Z] Connected to MySQL
+[2025-11-11T06:20:34.366Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:34.369Z] Connections closed.
+[2025-11-11T06:20:37.577Z] Connected to MongoDB
+[2025-11-11T06:20:37.594Z] Connected to MySQL
+[2025-11-11T06:20:37.596Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:37.599Z] Connections closed.
+[2025-11-11T06:20:40.800Z] Connected to MongoDB
+[2025-11-11T06:20:40.819Z] Connected to MySQL
+[2025-11-11T06:20:40.820Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:40.823Z] Connections closed.
+[2025-11-11T06:20:43.966Z] Connected to MongoDB
+[2025-11-11T06:20:43.984Z] Connected to MySQL
+[2025-11-11T06:20:43.985Z] Error: Class constructor ObjectId cannot be invoked without 'new'
+[2025-11-11T06:20:43.988Z] Connections closed.
+[2025-11-11T06:23:29.862Z] Connected to MongoDB
+[2025-11-11T06:23:29.882Z] Connected to MySQL
+[2025-11-11T06:23:29.890Z] Total documents to process (from checkpoint): 116
+[2025-11-11T06:23:29.938Z] Final batch inserted. Total processed: 116
+[2025-11-11T06:23:29.938Z] Migration finished successfully.
+[2025-11-11T06:23:29.943Z] Connections closed.
+[2025-11-11T06:23:33.025Z] Connected to MongoDB
+[2025-11-11T06:23:33.044Z] Connected to MySQL
+[2025-11-11T06:23:33.177Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T06:23:33.817Z] Batch inserted. Total processed: 2000
+[2025-11-11T06:23:34.141Z] Batch inserted. Total processed: 4000
+[2025-11-11T06:23:34.541Z] Batch inserted. Total processed: 6000
+[2025-11-11T06:23:34.833Z] Batch inserted. Total processed: 8000
+[2025-11-11T06:23:35.159Z] Batch inserted. Total processed: 10000
+[2025-11-11T06:23:35.543Z] Batch inserted. Total processed: 12000
+[2025-11-11T06:23:35.930Z] Batch inserted. Total processed: 14000
+[2025-11-11T06:23:36.121Z] Batch inserted. Total processed: 16000
+[2025-11-11T06:23:36.278Z] Batch inserted. Total processed: 18000
+[2025-11-11T06:23:36.538Z] Batch inserted. Total processed: 20000
+[2025-11-11T06:23:36.923Z] Batch inserted. Total processed: 22000
+[2025-11-11T06:23:37.171Z] Batch inserted. Total processed: 24000
+[2025-11-11T06:23:37.556Z] Batch inserted. Total processed: 26000
+[2025-11-11T06:23:37.921Z] Batch inserted. Total processed: 28000
+[2025-11-11T06:23:38.468Z] Batch inserted. Total processed: 30000
+[2025-11-11T06:23:38.848Z] Batch inserted. Total processed: 32000
+[2025-11-11T06:23:39.177Z] Batch inserted. Total processed: 34000
+[2025-11-11T06:23:39.509Z] Batch inserted. Total processed: 36000
+[2025-11-11T06:23:39.754Z] Batch inserted. Total processed: 38000
+[2025-11-11T06:23:40.189Z] Batch inserted. Total processed: 40000
+[2025-11-11T06:23:40.623Z] Batch inserted. Total processed: 42000
+[2025-11-11T06:23:41.023Z] Batch inserted. Total processed: 44000
+[2025-11-11T06:23:41.397Z] Batch inserted. Total processed: 46000
+[2025-11-11T06:23:41.819Z] Batch inserted. Total processed: 48000
+[2025-11-11T06:23:42.412Z] Batch inserted. Total processed: 50000
+[2025-11-11T06:23:42.886Z] Batch inserted. Total processed: 52000
+[2025-11-11T06:23:43.237Z] Batch inserted. Total processed: 54000
+[2025-11-11T06:23:43.767Z] Batch inserted. Total processed: 56000
+[2025-11-11T06:23:44.236Z] Batch inserted. Total processed: 58000
+[2025-11-11T06:23:44.769Z] Batch inserted. Total processed: 60000
+[2025-11-11T06:23:45.375Z] Batch inserted. Total processed: 62000
+[2025-11-11T06:23:45.913Z] Batch inserted. Total processed: 64000
+[2025-11-11T06:23:46.467Z] Batch inserted. Total processed: 66000
+[2025-11-11T06:23:46.814Z] Batch inserted. Total processed: 68000
+[2025-11-11T06:23:47.492Z] Batch inserted. Total processed: 70000
+[2025-11-11T06:23:48.327Z] Batch inserted. Total processed: 72000
+[2025-11-11T06:23:49.091Z] Batch inserted. Total processed: 74000
+[2025-11-11T06:23:49.834Z] Batch inserted. Total processed: 76000
+[2025-11-11T06:23:50.771Z] Batch inserted. Total processed: 78000
+[2025-11-11T06:23:51.194Z] Batch inserted. Total processed: 80000
+[2025-11-11T06:23:51.469Z] Batch inserted. Total processed: 82000
+[2025-11-11T06:23:51.857Z] Batch inserted. Total processed: 84000
+[2025-11-11T06:23:52.152Z] Batch inserted. Total processed: 86000
+[2025-11-11T06:23:52.403Z] Batch inserted. Total processed: 88000
+[2025-11-11T06:23:52.841Z] Batch inserted. Total processed: 90000
+[2025-11-11T06:23:53.161Z] Batch inserted. Total processed: 92000
+[2025-11-11T06:23:53.934Z] Batch inserted. Total processed: 94000
+[2025-11-11T06:23:54.313Z] Batch inserted. Total processed: 96000
+[2025-11-11T06:23:54.819Z] Batch inserted. Total processed: 98000
+[2025-11-11T06:23:55.421Z] Batch inserted. Total processed: 100000
+[2025-11-11T06:23:55.924Z] Batch inserted. Total processed: 102000
+[2025-11-11T06:23:56.435Z] Batch inserted. Total processed: 104000
+[2025-11-11T06:23:56.982Z] Batch inserted. Total processed: 106000
+[2025-11-11T06:23:57.661Z] Batch inserted. Total processed: 108000
+[2025-11-11T06:23:58.130Z] Batch inserted. Total processed: 110000
+[2025-11-11T06:23:58.836Z] Batch inserted. Total processed: 112000
+[2025-11-11T06:23:59.445Z] Batch inserted. Total processed: 114000
+[2025-11-11T06:24:00.043Z] Batch inserted. Total processed: 116000
+[2025-11-11T06:24:00.546Z] Batch inserted. Total processed: 118000
+[2025-11-11T06:24:00.831Z] Batch inserted. Total processed: 120000
+[2025-11-11T06:24:01.116Z] Batch inserted. Total processed: 122000
+[2025-11-11T06:24:01.603Z] Batch inserted. Total processed: 124000
+[2025-11-11T06:24:02.071Z] Batch inserted. Total processed: 126000
+[2025-11-11T06:24:02.465Z] Batch inserted. Total processed: 128000
+[2025-11-11T06:24:02.914Z] Batch inserted. Total processed: 130000
+[2025-11-11T06:24:03.229Z] Batch inserted. Total processed: 132000
+[2025-11-11T06:24:03.255Z] Final batch inserted. Total processed: 132116
+[2025-11-11T06:24:03.256Z] Migration finished successfully.
+[2025-11-11T06:24:03.262Z] Connections closed.
+[2025-11-11T06:24:06.367Z] Connected to MongoDB
+[2025-11-11T06:24:06.387Z] Connected to MySQL
+[2025-11-11T06:24:06.510Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T06:24:07.070Z] Batch inserted. Total processed: 2000
+[2025-11-11T06:24:07.405Z] Batch inserted. Total processed: 4000
+[2025-11-11T06:24:07.746Z] Batch inserted. Total processed: 6000
+[2025-11-11T06:24:07.995Z] Batch inserted. Total processed: 8000
+[2025-11-11T06:24:08.335Z] Batch inserted. Total processed: 10000
+[2025-11-11T06:24:08.764Z] Batch inserted. Total processed: 12000
+[2025-11-11T06:24:09.168Z] Batch inserted. Total processed: 14000
+[2025-11-11T06:24:09.325Z] Batch inserted. Total processed: 16000
+[2025-11-11T06:24:09.502Z] Batch inserted. Total processed: 18000
+[2025-11-11T06:24:09.729Z] Batch inserted. Total processed: 20000
+[2025-11-11T06:24:10.070Z] Batch inserted. Total processed: 22000
+[2025-11-11T06:24:10.351Z] Batch inserted. Total processed: 24000
+[2025-11-11T06:24:10.774Z] Batch inserted. Total processed: 26000
+[2025-11-11T06:24:11.126Z] Batch inserted. Total processed: 28000
+[2025-11-11T06:24:11.687Z] Batch inserted. Total processed: 30000
+[2025-11-11T06:24:12.041Z] Batch inserted. Total processed: 32000
+[2025-11-11T06:24:12.287Z] Batch inserted. Total processed: 34000
+[2025-11-11T06:24:12.611Z] Batch inserted. Total processed: 36000
+[2025-11-11T06:24:12.836Z] Batch inserted. Total processed: 38000
+[2025-11-11T06:24:13.229Z] Batch inserted. Total processed: 40000
+[2025-11-11T06:24:13.659Z] Batch inserted. Total processed: 42000
+[2025-11-11T06:24:14.005Z] Batch inserted. Total processed: 44000
+[2025-11-11T06:24:14.491Z] Batch inserted. Total processed: 46000
+[2025-11-11T06:24:15.042Z] Batch inserted. Total processed: 48000
+[2025-11-11T06:24:15.841Z] Batch inserted. Total processed: 50000
+[2025-11-11T06:24:16.579Z] Batch inserted. Total processed: 52000
+[2025-11-11T06:24:17.075Z] Batch inserted. Total processed: 54000
+[2025-11-11T06:24:17.699Z] Batch inserted. Total processed: 56000
+[2025-11-11T06:24:18.139Z] Batch inserted. Total processed: 58000
+[2025-11-11T06:24:18.575Z] Batch inserted. Total processed: 60000
+[2025-11-11T06:24:19.118Z] Batch inserted. Total processed: 62000
+[2025-11-11T06:24:19.794Z] Batch inserted. Total processed: 64000
+[2025-11-11T06:24:20.340Z] Batch inserted. Total processed: 66000
+[2025-11-11T06:24:20.757Z] Batch inserted. Total processed: 68000
+[2025-11-11T06:24:21.363Z] Batch inserted. Total processed: 70000
+[2025-11-11T06:24:22.297Z] Batch inserted. Total processed: 72000
+[2025-11-11T06:24:23.202Z] Batch inserted. Total processed: 74000
+[2025-11-11T06:24:24.110Z] Batch inserted. Total processed: 76000
+[2025-11-11T06:24:25.086Z] Batch inserted. Total processed: 78000
+[2025-11-11T06:24:25.520Z] Batch inserted. Total processed: 80000
+[2025-11-11T06:24:26.066Z] Batch inserted. Total processed: 82000
+[2025-11-11T06:24:26.672Z] Batch inserted. Total processed: 84000
+[2025-11-11T06:24:27.081Z] Batch inserted. Total processed: 86000
+[2025-11-11T06:24:27.417Z] Batch inserted. Total processed: 88000
+[2025-11-11T06:24:27.908Z] Batch inserted. Total processed: 90000
+[2025-11-11T06:24:28.365Z] Batch inserted. Total processed: 92000
+[2025-11-11T06:24:29.204Z] Batch inserted. Total processed: 94000
+[2025-11-11T06:24:29.713Z] Batch inserted. Total processed: 96000
+[2025-11-11T06:24:30.378Z] Batch inserted. Total processed: 98000
+[2025-11-11T06:24:31.007Z] Batch inserted. Total processed: 100000
+[2025-11-11T06:24:31.566Z] Batch inserted. Total processed: 102000
+[2025-11-11T06:24:32.117Z] Batch inserted. Total processed: 104000
+[2025-11-11T06:24:32.769Z] Batch inserted. Total processed: 106000
+[2025-11-11T06:24:33.702Z] Batch inserted. Total processed: 108000
+[2025-11-11T06:24:34.172Z] Batch inserted. Total processed: 110000
+[2025-11-11T06:24:34.853Z] Batch inserted. Total processed: 112000
+[2025-11-11T06:24:35.471Z] Batch inserted. Total processed: 114000
+[2025-11-11T06:24:35.998Z] Batch inserted. Total processed: 116000
+[2025-11-11T06:24:36.567Z] Batch inserted. Total processed: 118000
+[2025-11-11T06:24:36.940Z] Batch inserted. Total processed: 120000
+[2025-11-11T06:24:37.366Z] Batch inserted. Total processed: 122000
+[2025-11-11T06:24:37.851Z] Batch inserted. Total processed: 124000
+[2025-11-11T06:24:38.359Z] Batch inserted. Total processed: 126000
+[2025-11-11T06:24:38.769Z] Batch inserted. Total processed: 128000
+[2025-11-11T06:24:39.223Z] Batch inserted. Total processed: 130000
+[2025-11-11T06:24:39.554Z] Batch inserted. Total processed: 132000
+[2025-11-11T06:24:39.571Z] Final batch inserted. Total processed: 132116
+[2025-11-11T06:24:39.571Z] Migration finished successfully.
+[2025-11-11T06:24:39.576Z] Connections closed.
+[2025-11-11T06:29:00.549Z] Connected to MongoDB
+[2025-11-11T06:29:00.567Z] Connected to MySQL
+[2025-11-11T06:29:00.723Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T06:29:01.380Z] ✅ Batch inserted. Total processed: 2000
+[2025-11-11T06:29:01.710Z] ✅ Batch inserted. Total processed: 4000
+[2025-11-11T06:29:02.070Z] ✅ Batch inserted. Total processed: 6000
+[2025-11-11T06:29:02.339Z] ✅ Batch inserted. Total processed: 8000
+[2025-11-11T06:29:02.655Z] ✅ Batch inserted. Total processed: 10000
+[2025-11-11T06:29:02.996Z] ✅ Batch inserted. Total processed: 12000
+[2025-11-11T06:29:03.362Z] ✅ Batch inserted. Total processed: 14000
+[2025-11-11T06:29:03.546Z] ✅ Batch inserted. Total processed: 16000
+[2025-11-11T06:29:03.787Z] ✅ Batch inserted. Total processed: 18000
+[2025-11-11T06:29:04.032Z] ✅ Batch inserted. Total processed: 20000
+[2025-11-11T06:29:04.377Z] ✅ Batch inserted. Total processed: 22000
+[2025-11-11T06:29:04.710Z] ✅ Batch inserted. Total processed: 24000
+[2025-11-11T06:29:05.101Z] ✅ Batch inserted. Total processed: 26000
+[2025-11-11T06:29:05.445Z] ✅ Batch inserted. Total processed: 28000
+[2025-11-11T06:29:06.021Z] ✅ Batch inserted. Total processed: 30000
+[2025-11-11T06:29:06.394Z] ✅ Batch inserted. Total processed: 32000
+[2025-11-11T06:29:06.689Z] ✅ Batch inserted. Total processed: 34000
+[2025-11-11T06:29:06.992Z] ✅ Batch inserted. Total processed: 36000
+[2025-11-11T06:29:07.230Z] ✅ Batch inserted. Total processed: 38000
+[2025-11-11T06:29:07.592Z] ✅ Batch inserted. Total processed: 40000
+[2025-11-11T06:29:08.039Z] ✅ Batch inserted. Total processed: 42000
+[2025-11-11T06:29:08.413Z] ✅ Batch inserted. Total processed: 44000
+[2025-11-11T06:29:08.785Z] ✅ Batch inserted. Total processed: 46000
+[2025-11-11T06:29:09.201Z] ✅ Batch inserted. Total processed: 48000
+[2025-11-11T06:29:09.730Z] ✅ Batch inserted. Total processed: 50000
+[2025-11-11T06:29:10.190Z] ✅ Batch inserted. Total processed: 52000
+[2025-11-11T06:29:10.509Z] ✅ Batch inserted. Total processed: 54000
+[2025-11-11T06:29:11.039Z] ✅ Batch inserted. Total processed: 56000
+[2025-11-11T06:29:11.418Z] ✅ Batch inserted. Total processed: 58000
+[2025-11-11T06:29:11.859Z] ✅ Batch inserted. Total processed: 60000
+[2025-11-11T06:29:12.406Z] ✅ Batch inserted. Total processed: 62000
+[2025-11-11T06:29:12.974Z] ✅ Batch inserted. Total processed: 64000
+[2025-11-11T06:29:13.384Z] ✅ Batch inserted. Total processed: 66000
+[2025-11-11T06:29:13.791Z] ✅ Batch inserted. Total processed: 68000
+[2025-11-11T06:29:14.357Z] ✅ Batch inserted. Total processed: 70000
+[2025-11-11T06:29:15.167Z] ✅ Batch inserted. Total processed: 72000
+[2025-11-11T06:29:15.904Z] ✅ Batch inserted. Total processed: 74000
+[2025-11-11T06:29:16.691Z] ✅ Batch inserted. Total processed: 76000
+[2025-11-11T06:29:17.616Z] ✅ Batch inserted. Total processed: 78000
+[2025-11-11T06:29:18.078Z] ✅ Batch inserted. Total processed: 80000
+[2025-11-11T06:29:18.371Z] ✅ Batch inserted. Total processed: 82000
+[2025-11-11T06:29:18.776Z] ✅ Batch inserted. Total processed: 84000
+[2025-11-11T06:29:19.055Z] ✅ Batch inserted. Total processed: 86000
+[2025-11-11T06:29:19.269Z] ✅ Batch inserted. Total processed: 88000
+[2025-11-11T06:29:19.658Z] ✅ Batch inserted. Total processed: 90000
+[2025-11-11T06:29:19.999Z] ✅ Batch inserted. Total processed: 92000
+[2025-11-11T06:29:20.641Z] ✅ Batch inserted. Total processed: 94000
+[2025-11-11T06:29:21.005Z] ✅ Batch inserted. Total processed: 96000
+[2025-11-11T06:29:21.493Z] ✅ Batch inserted. Total processed: 98000
+[2025-11-11T06:29:22.122Z] ✅ Batch inserted. Total processed: 100000
+[2025-11-11T06:29:22.669Z] ✅ Batch inserted. Total processed: 102000
+[2025-11-11T06:29:23.211Z] ✅ Batch inserted. Total processed: 104000
+[2025-11-11T06:29:23.768Z] ✅ Batch inserted. Total processed: 106000
+[2025-11-11T06:29:24.526Z] ✅ Batch inserted. Total processed: 108000
+[2025-11-11T06:29:24.996Z] ✅ Batch inserted. Total processed: 110000
+[2025-11-11T06:29:25.718Z] ✅ Batch inserted. Total processed: 112000
+[2025-11-11T06:29:26.491Z] ✅ Batch inserted. Total processed: 114000
+[2025-11-11T06:29:27.178Z] ✅ Batch inserted. Total processed: 116000
+[2025-11-11T06:29:27.833Z] ✅ Batch inserted. Total processed: 118000
+[2025-11-11T06:29:28.172Z] ✅ Batch inserted. Total processed: 120000
+[2025-11-11T06:29:28.511Z] ✅ Batch inserted. Total processed: 122000
+[2025-11-11T06:29:29.131Z] ✅ Batch inserted. Total processed: 124000
+[2025-11-11T06:29:29.592Z] ✅ Batch inserted. Total processed: 126000
+[2025-11-11T06:29:30.082Z] ✅ Batch inserted. Total processed: 128000
+[2025-11-11T06:29:30.649Z] ✅ Batch inserted. Total processed: 130000
+[2025-11-11T06:29:31.131Z] ✅ Batch inserted. Total processed: 132000
+[2025-11-11T06:29:31.158Z] Final batch inserted. Total processed: 132116
+[2025-11-11T06:29:31.159Z] Migration finished successfully.
+[2025-11-11T06:29:31.170Z] Connections closed.
+[2025-11-11T06:29:34.106Z] Connected to MongoDB
+[2025-11-11T06:29:34.124Z] Connected to MySQL
+[2025-11-11T06:29:34.265Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T06:29:34.788Z] ✅ Batch inserted. Total processed: 2000
+[2025-11-11T06:29:35.132Z] ✅ Batch inserted. Total processed: 4000
+[2025-11-11T06:29:35.502Z] ✅ Batch inserted. Total processed: 6000
+[2025-11-11T06:29:35.790Z] ✅ Batch inserted. Total processed: 8000
+[2025-11-11T06:29:36.126Z] ✅ Batch inserted. Total processed: 10000
+[2025-11-11T06:29:36.454Z] ✅ Batch inserted. Total processed: 12000
+[2025-11-11T06:29:36.845Z] ✅ Batch inserted. Total processed: 14000
+[2025-11-11T06:29:37.014Z] ✅ Batch inserted. Total processed: 16000
+[2025-11-11T06:29:37.173Z] ✅ Batch inserted. Total processed: 18000
+[2025-11-11T06:29:37.401Z] ✅ Batch inserted. Total processed: 20000
+[2025-11-11T06:29:37.742Z] ✅ Batch inserted. Total processed: 22000
+[2025-11-11T06:29:37.995Z] ✅ Batch inserted. Total processed: 24000
+[2025-11-11T06:29:38.372Z] ✅ Batch inserted. Total processed: 26000
+[2025-11-11T06:29:38.701Z] ✅ Batch inserted. Total processed: 28000
+[2025-11-11T06:29:39.307Z] ✅ Batch inserted. Total processed: 30000
+[2025-11-11T06:29:39.699Z] ✅ Batch inserted. Total processed: 32000
+[2025-11-11T06:29:39.961Z] ✅ Batch inserted. Total processed: 34000
+[2025-11-11T06:29:40.323Z] ✅ Batch inserted. Total processed: 36000
+[2025-11-11T06:34:47.884Z] Connected to MongoDB
+[2025-11-11T06:34:47.906Z] Connected to MySQL
+[2025-11-11T06:34:47.981Z] Total documents to process (from checkpoint): 96116
+[2025-11-11T06:34:48.481Z] ✅ Batch inserted. Total processed: 2000
+[2025-11-11T06:34:48.895Z] ✅ Batch inserted. Total processed: 4000
+[2025-11-11T06:34:49.291Z] ✅ Batch inserted. Total processed: 6000
+[2025-11-11T06:34:49.706Z] ✅ Batch inserted. Total processed: 8000
+[2025-11-11T06:34:50.136Z] ✅ Batch inserted. Total processed: 10000
+[2025-11-11T06:34:50.545Z] ✅ Batch inserted. Total processed: 12000
+[2025-11-11T06:34:51.029Z] ✅ Batch inserted. Total processed: 14000
+[2025-11-11T06:34:51.537Z] ✅ Batch inserted. Total processed: 16000
+[2025-11-11T06:34:51.907Z] ✅ Batch inserted. Total processed: 18000
+[2025-11-11T06:34:52.476Z] ✅ Batch inserted. Total processed: 20000
+[2025-11-11T06:34:52.903Z] ✅ Batch inserted. Total processed: 22000
+[2025-11-11T06:34:53.483Z] ✅ Batch inserted. Total processed: 24000
+[2025-11-11T06:34:53.981Z] ✅ Batch inserted. Total processed: 26000
+[2025-11-11T06:34:54.587Z] ✅ Batch inserted. Total processed: 28000
+[2025-11-11T06:34:55.086Z] ✅ Batch inserted. Total processed: 30000
+[2025-11-11T06:34:55.482Z] ✅ Batch inserted. Total processed: 32000
+[2025-11-11T06:34:55.929Z] ✅ Batch inserted. Total processed: 34000
+[2025-11-11T06:34:56.798Z] ✅ Batch inserted. Total processed: 36000
+[2025-11-11T06:34:57.547Z] ✅ Batch inserted. Total processed: 38000
+[2025-11-11T06:34:58.386Z] ✅ Batch inserted. Total processed: 40000
+[2025-11-11T06:34:59.331Z] ✅ Batch inserted. Total processed: 42000
+[2025-11-11T06:34:59.867Z] ✅ Batch inserted. Total processed: 44000
+[2025-11-11T06:35:00.225Z] ✅ Batch inserted. Total processed: 46000
+[2025-11-11T06:35:00.496Z] ✅ Batch inserted. Total processed: 48000
+[2025-11-11T06:35:00.773Z] ✅ Batch inserted. Total processed: 50000
+[2025-11-11T06:35:01.042Z] ✅ Batch inserted. Total processed: 52000
+[2025-11-11T06:35:01.564Z] ✅ Batch inserted. Total processed: 54000
+[2025-11-11T06:35:01.913Z] ✅ Batch inserted. Total processed: 56000
+[2025-11-11T06:35:02.498Z] ✅ Batch inserted. Total processed: 58000
+[2025-11-11T06:35:02.910Z] ✅ Batch inserted. Total processed: 60000
+[2025-11-11T06:35:03.534Z] ✅ Batch inserted. Total processed: 62000
+[2025-11-11T06:35:04.097Z] ✅ Batch inserted. Total processed: 64000
+[2025-11-11T06:35:04.584Z] ✅ Batch inserted. Total processed: 66000
+[2025-11-11T06:35:05.107Z] ✅ Batch inserted. Total processed: 68000
+[2025-11-11T06:35:05.613Z] ✅ Batch inserted. Total processed: 70000
+[2025-11-11T06:35:06.337Z] ✅ Batch inserted. Total processed: 72000
+[2025-11-11T06:35:06.955Z] ✅ Batch inserted. Total processed: 74000
+[2025-11-11T06:35:07.780Z] ✅ Batch inserted. Total processed: 76000
+[2025-11-11T06:35:08.527Z] ✅ Batch inserted. Total processed: 78000
+[2025-11-11T06:35:09.146Z] ✅ Batch inserted. Total processed: 80000
+[2025-11-11T06:35:09.727Z] ✅ Batch inserted. Total processed: 82000
+[2025-11-11T06:35:10.100Z] ✅ Batch inserted. Total processed: 84000
+[2025-11-11T06:35:10.575Z] ✅ Batch inserted. Total processed: 86000
+[2025-11-11T06:35:11.183Z] ✅ Batch inserted. Total processed: 88000
+[2025-11-11T06:35:11.649Z] ✅ Batch inserted. Total processed: 90000
+[2025-11-11T06:35:12.227Z] ✅ Batch inserted. Total processed: 92000
+[2025-11-11T06:35:12.924Z] ✅ Batch inserted. Total processed: 94000
+[2025-11-11T06:35:13.394Z] ✅ Batch inserted. Total processed: 96000
+[2025-11-11T06:35:13.420Z] Final batch inserted. Total processed: 96116
+[2025-11-11T06:35:13.421Z] Migration finished successfully.
+[2025-11-11T06:35:13.427Z] Connections closed.
+[2025-11-11T06:36:09.381Z] Connected to MongoDB
+[2025-11-11T06:36:09.405Z] Connected to MySQL
+[2025-11-11T06:36:09.582Z] Total documents to process (from checkpoint): 132116
+[2025-11-11T06:36:10.235Z] ✅ Batch inserted. Total processed: 2000
+[2025-11-11T06:36:10.540Z] ✅ Batch inserted. Total processed: 4000
+[2025-11-11T06:36:10.914Z] ✅ Batch inserted. Total processed: 6000
+[2025-11-11T06:36:11.186Z] ✅ Batch inserted. Total processed: 8000
+[2025-11-11T06:36:11.521Z] ✅ Batch inserted. Total processed: 10000
+[2025-11-11T06:36:11.955Z] ✅ Batch inserted. Total processed: 12000
+[2025-11-11T06:36:12.402Z] ✅ Batch inserted. Total processed: 14000
+[2025-11-11T06:36:12.587Z] ✅ Batch inserted. Total processed: 16000
+[2025-11-11T06:36:12.763Z] ✅ Batch inserted. Total processed: 18000
+[2025-11-11T06:36:13.001Z] ✅ Batch inserted. Total processed: 20000
+[2025-11-11T06:36:13.335Z] ✅ Batch inserted. Total processed: 22000
+[2025-11-11T06:36:13.585Z] ✅ Batch inserted. Total processed: 24000
+[2025-11-11T06:36:14.006Z] ✅ Batch inserted. Total processed: 26000
+[2025-11-11T06:36:14.364Z] ✅ Batch inserted. Total processed: 28000
+[2025-11-11T06:36:14.994Z] ✅ Batch inserted. Total processed: 30000
+[2025-11-11T06:36:15.374Z] ✅ Batch inserted. Total processed: 32000
+[2025-11-11T06:36:15.698Z] ✅ Batch inserted. Total processed: 34000
+[2025-11-11T06:36:16.050Z] ✅ Batch inserted. Total processed: 36000
+[2025-11-11T06:36:16.397Z] ✅ Batch inserted. Total processed: 38000
+[2025-11-11T06:36:16.862Z] ✅ Batch inserted. Total processed: 40000
+[2025-11-11T06:36:17.432Z] ✅ Batch inserted. Total processed: 42000
+[2025-11-11T06:36:17.902Z] ✅ Batch inserted. Total processed: 44000
+[2025-11-11T06:36:18.303Z] ✅ Batch inserted. Total processed: 46000
+[2025-11-11T06:36:18.730Z] ✅ Batch inserted. Total processed: 48000
+[2025-11-11T06:36:19.330Z] ✅ Batch inserted. Total processed: 50000
+[2025-11-11T06:36:19.785Z] ✅ Batch inserted. Total processed: 52000
+[2025-11-11T06:36:20.170Z] ✅ Batch inserted. Total processed: 54000
+[2025-11-11T06:36:20.848Z] ✅ Batch inserted. Total processed: 56000
+[2025-11-11T06:36:21.269Z] ✅ Batch inserted. Total processed: 58000
+[2025-11-11T06:36:21.716Z] ✅ Batch inserted. Total processed: 60000
+[2025-11-11T06:36:22.288Z] ✅ Batch inserted. Total processed: 62000
+[2025-11-11T06:36:22.879Z] ✅ Batch inserted. Total processed: 64000
+[2025-11-11T06:36:23.349Z] ✅ Batch inserted. Total processed: 66000
+[2025-11-11T06:36:23.744Z] ✅ Batch inserted. Total processed: 68000
+[2025-11-11T06:36:24.315Z] ✅ Batch inserted. Total processed: 70000
+[2025-11-11T06:36:25.271Z] ✅ Batch inserted. Total processed: 72000
+[2025-11-11T06:36:26.152Z] ✅ Batch inserted. Total processed: 74000
+[2025-11-11T06:36:27.300Z] ✅ Batch inserted. Total processed: 76000
+[2025-11-11T06:36:28.285Z] ✅ Batch inserted. Total processed: 78000
+[2025-11-11T06:36:28.756Z] ✅ Batch inserted. Total processed: 80000
+[2025-11-11T06:36:29.081Z] ✅ Batch inserted. Total processed: 82000
+[2025-11-11T06:36:29.412Z] ✅ Batch inserted. Total processed: 84000
+[2025-11-11T06:36:29.685Z] ✅ Batch inserted. Total processed: 86000
+[2025-11-11T06:36:29.910Z] ✅ Batch inserted. Total processed: 88000
+[2025-11-11T06:36:30.381Z] ✅ Batch inserted. Total processed: 90000
+[2025-11-11T06:36:30.760Z] ✅ Batch inserted. Total processed: 92000
+[2025-11-11T06:36:31.583Z] ✅ Batch inserted. Total processed: 94000
+[2025-11-11T06:36:31.999Z] ✅ Batch inserted. Total processed: 96000
+[2025-11-11T06:36:32.492Z] ✅ Batch inserted. Total processed: 98000
+[2025-11-11T06:36:33.051Z] ✅ Batch inserted. Total processed: 100000
+[2025-11-11T06:36:33.538Z] ✅ Batch inserted. Total processed: 102000
+[2025-11-11T06:36:34.017Z] ✅ Batch inserted. Total processed: 104000
+[2025-11-11T06:36:34.542Z] ✅ Batch inserted. Total processed: 106000
+[2025-11-11T06:36:35.309Z] ✅ Batch inserted. Total processed: 108000
+[2025-11-11T06:36:35.938Z] ✅ Batch inserted. Total processed: 110000
+[2025-11-11T06:36:36.819Z] ✅ Batch inserted. Total processed: 112000
+[2025-11-11T06:36:37.515Z] ✅ Batch inserted. Total processed: 114000
+[2025-11-11T06:36:38.063Z] ✅ Batch inserted. Total processed: 116000
+[2025-11-11T06:36:38.573Z] ✅ Batch inserted. Total processed: 118000
+[2025-11-11T06:36:38.865Z] ✅ Batch inserted. Total processed: 120000
+[2025-11-11T06:36:39.185Z] ✅ Batch inserted. Total processed: 122000
+[2025-11-11T06:36:39.714Z] ✅ Batch inserted. Total processed: 124000
+[2025-11-11T06:36:40.149Z] ✅ Batch inserted. Total processed: 126000
+[2025-11-11T06:36:40.507Z] ✅ Batch inserted. Total processed: 128000
+[2025-11-11T06:36:40.972Z] ✅ Batch inserted. Total processed: 130000
+[2025-11-11T06:36:41.293Z] ✅ Batch inserted. Total processed: 132000
+[2025-11-11T06:36:41.310Z] Final batch inserted. Total processed: 132116
+[2025-11-11T06:36:41.310Z] Migration finished successfully.
+[2025-11-11T06:36:41.316Z] Connections closed.
